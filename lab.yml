@@ -1,9 +1,15 @@
-lab_id: lab-XX
-title: Untitled Lab
-status: planning
+lab_id: lab-02
+title: Raspberry Pi LED Lab
+status: implemented
 course: IT1080C
-owners: []
+owners:
+  - Tyler Dalton
 
 equipment:
-  required: []
+  required:
+    - Cisco 3570 & 2960
+    - Juniper EX4550
+    - Raspberry Pi's w/ scripts
+    - GPIO connecters, LED's, Breadboards
+    - Ethernet cables (2 long, one cable per student)
   optional: []
