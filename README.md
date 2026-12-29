@@ -1,14 +1,14 @@
-# Lab XX — Untitled Lab
+# Lab 02 — Raspberry Pi LED Lab
 
 > Replace every placeholder before the lab is considered ready.
 
 ## Purpose
 
-Briefly explain what students will do and learn.
+Remotely access a Raspberry Pi using SSH and execute preconfigured Python scripts to control LEDs connected to the Pi's GPIO pins.
 
 ## Status
 
-Planning
+Implemented
 
 ## Documentation
 
